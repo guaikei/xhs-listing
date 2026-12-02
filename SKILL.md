@@ -6,6 +6,11 @@ name: xhs-listing
 description: "小红shu列表数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红shu列表数据｜作品列表·评论列表·搜索列表·按需取回"
+display_name_en: "Xiaohongshu Listing"
+description_zh: "小红shu列表数据只读技能：给一个关键词或笔记/博主主页链接，按需取回公开列表数据——关键词搜索返回笔记标题、发布时间、点赞、评论、收藏、分享与发布者 user 对象；笔记详情返回正文、图片与互动；评论可按近 N 天过滤；博主作品返回笔记列表与 user.fans/liked/collected。输出统一结构化 JSON，成功、无结果与失败同一信封，不登录、不发布、不点赞、不评论、不关注。按量 Token 单次最多 10000 条；包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT，详情无条数限制。适用于爆款选题、竞品监控、KOL 筛选与评论舆情分析。"
+description_en: "Read-only Xiaohongshu list data skill: pass a keyword or a note/creator profile URL to retrieve public lists on demand. Keyword search returns note titles, publish time, likes, comments, collects, shares and the author user object; note details return text, images and engagement; comments support a recent-days filter; creator posts return note lists plus user.fans, liked and collected. Structured JSON in one envelope for success, empty results and failures. No login, posting, likes, comments or follows. Volume Token: max 10000 items per call; monthly plan limits: search max 40, posts max 30, comments max 20 (PLAN_LIMIT when exceeded); note details uncapped. Use for trending topic research, competitor monitoring, KOL screening and comment sentiment analysis."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
